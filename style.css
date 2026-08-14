@@ -147,7 +147,15 @@ footer {
 
 .quick-links a,
 .contact-info p,
-.social-media a{
+.social-media a {
   margin-bottom: 6px;
-  color: #CCCCCC;
+  color: #cccccc;
+}
+
+#popupBox {
+  background-color: #ff6b35;
+  text-align: center;
+  color: white;
+  padding: 12px 0;
+  display: none;
 }
