@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* header-section */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a2e;
+  padding: 16px;
+}
+nav .logo {
+  font-weight: bold;
+  font-size: 26px;
+  color: white;
+}
+nav .forge {
+  color: #ff6b35;
+}
+nav .menu {
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+}
+button {
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.banner {
+  background-image:
+    linear-gradient(rgba(20, 15, 12, 0.65)), url(./images/banner.jpg);
+  height: 40vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.banner .box {
+  color: white;
+}
+.banner h2 {
+  font-weight: bold;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
