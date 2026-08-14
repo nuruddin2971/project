@@ -60,6 +60,9 @@ button {
 }
 
 /* main-section */
+.service {
+  margin: 20px 70px;
+}
 .service-head {
   display: flex;
   flex-direction: column;
@@ -70,7 +73,7 @@ button {
   font-size: 28px;
   margin-bottom: 8px;
 }
-.cards {
+/* .cards {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -80,10 +83,24 @@ button {
 .card {
   width: 25%;
   background-color: white;
+  border-radius: 12px;
+} */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
 }
 .card img {
   width: 100%;
   height: 220px;
+  border-radius: 12px 12px 0 0;
 }
 .card button {
   background-color: #1a1a2e;
@@ -96,4 +113,41 @@ button {
 .card p,
 .card button {
   margin: 12px 0 12px 12px;
+}
+
+/* footer-section */
+
+footer {
+  background-color: #1a1a2e;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  padding: 50px 0;
+}
+
+.quick-links {
+  display: flex;
+  flex-direction: column;
+}
+.social-media {
+  display: flex;
+  flex-direction: column;
+}
+.quick-links h4,
+.contact-info h4,
+.social-media h4 {
+  margin-bottom: 20px;
+}
+.quick-links a,
+.social-media a {
+  text-decoration: none;
+  color: white;
+}
+
+.quick-links a,
+.contact-info p,
+.social-media a{
+  margin-bottom: 6px;
+  color: #CCCCCC;
 }
